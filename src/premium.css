@@ -19,7 +19,7 @@ h1,h2 { font-weight: 900; }
 h2 { font-size: clamp(2.5rem,4.1vw,4rem); line-height: 1.08; }
 ::selection { background: var(--red); color: #fff; }
 .reading-progress { position: fixed; z-index: 160; top: 0; left: 0; width: 100%; height: 3px; background: var(--red); transform: scaleX(var(--page-progress,0)); transform-origin: left; pointer-events: none; }
-.header { background: #ffffffed; backdrop-filter: blur(22px); }
+.header { background: #fff; }
 .nav { height: 94px; }
 .nav-links { font-weight: 800; }
 .brand-wordmark>strong { font-family: 'Poppins','HEXA Bengali',sans-serif; font-weight: 900; letter-spacing: -1.6px; }

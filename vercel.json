@@ -2,5 +2,6 @@
   "framework": "vite",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "functions": { "api/content.js": { "includeFiles": "shared/**" } }
+  "functions": { "api/content.js": { "includeFiles": "shared/**" } },
+  "rewrites": [{ "source": "/((?!api/|assets/|images/|fonts/).*)", "destination": "/index.html" }]
 }

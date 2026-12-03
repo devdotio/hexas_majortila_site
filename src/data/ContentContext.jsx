@@ -9,7 +9,7 @@ export function ContentProvider({children}){
 export const useContent=()=>useContext(Context)
 export const registrationPhone = '+8801334934850'
 export function contactNumber(content, registration) {
- const route = window.location.hash.replace(/^#/, '')
+ const route = window.location.pathname.replace(/\/+$/, '') || '/'
  const isRegistration = registration ?? ['/exam-registration','/mock-partial-registration','/facilities/registration-corner','/facilities/mock-test'].includes(route)
  return isRegistration ? registrationPhone : content.phone
 }

@@ -19,7 +19,7 @@ export default function Header({ navigate, route, menuOpen, setMenuOpen }) {
     return () => { document.removeEventListener('pointerdown', close); document.removeEventListener('keydown', close) }
   }, [menuOpen, setMenuOpen])
   useEffect(() => { header.current?.querySelectorAll('details[open]').forEach(el => el.removeAttribute('open')) }, [route])
-  const link = (path, label) => <a href={`#${path}`} aria-current={route === path ? 'page' : undefined} onClick={() => setMenuOpen(false)}>{label}</a>
+  const link = (path, label) => <a href={path} aria-current={route === path ? 'page' : undefined} onClick={() => setMenuOpen(false)}>{label}</a>
   return <header className="header" ref={header}>
     <div className="container nav"><Logo onHome={() => navigate('/')}/>
       <nav className="nav-links" aria-label="Main navigation">

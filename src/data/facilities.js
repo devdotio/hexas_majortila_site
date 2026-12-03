@@ -117,7 +117,7 @@ Object.assign(facilities, {
     "outcome": "Build familiarity with the test environment.",
     "actionPath": "/mock-partial-registration",
     "actionLabel": "Mock test registration",
-    "image": "./images/mock-test.jpg"
+    "image": "/images/mock-test.jpg"
   },
   "hicu-zone": {
     "title": "HICU Zone",
@@ -141,7 +141,7 @@ Object.assign(facilities, {
       "Confirm your next step"
     ],
     "outcome": "Find the support that fits your preparation.",
-    "image": "./images/hicu-zone.jpg"
+    "image": "/images/hicu-zone.jpg"
   },
   "spoken-club": {
     "title": "Spoken Club",
@@ -165,7 +165,7 @@ Object.assign(facilities, {
       "Practise with fellow learners"
     ],
     "outcome": "Keep building confidence through conversation.",
-    "image": "./images/spoken-club.jpg"
+    "image": "/images/spoken-club.jpg"
   },
   "registration-corner": {
     "title": "Registration Corner",
@@ -191,7 +191,7 @@ Object.assign(facilities, {
     "outcome": "Get clear guidance for your IELTS registration.",
     "actionPath": "/exam-registration",
     "actionLabel": "Registration information",
-    "image": "./images/registration-corner.jpg"
+    "image": "/images/registration-corner.jpg"
   },
   "spoken-female": {
     "title": "Spoken Female",
@@ -215,12 +215,12 @@ Object.assign(facilities, {
       "Join speaking and presentation practice"
     ],
     "outcome": "Grow more comfortable expressing your ideas in English.",
-    "image": "./images/spoken-female.jpg"
+    "image": "/images/spoken-female.jpg"
   }
 })
 
 facilities['reading-club'] = {
- title: 'Reading Club', kicker: 'Reading practice together', mark: 'RC', image: './images/reading-club.jpg',
+ title: 'Reading Club', kicker: 'Reading practice together', mark: 'RC', image: '/images/reading-club.jpg',
  intro: 'Join fellow learners for reading practice at HEXA’S Majortila.',
  statement: 'Read, practise and build confidence.',
  points: [['Reading practice', 'Spend time working through reading passages with fellow learners.'], ['Session information', 'Contact the team to confirm the next Reading Club session.']],

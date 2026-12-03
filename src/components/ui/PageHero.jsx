@@ -2,8 +2,8 @@ import AnimatedText from './AnimatedText.jsx'
 export default function PageHero({ eyebrow, title, accent, description, actions, stats, dark = false }) {
   return (
     <section className={`page-hero ${dark ? 'page-hero-dark' : ''}`}>
-      <div className="page-orb page-orb-a" aria-hidden="true"/><div className="page-orb page-orb-b" aria-hidden="true"/>
-      <div className="page-hero-symbol" aria-hidden="true">✳</div>
+      
+      
       <div className="container page-hero-inner">
         <div className="page-hero-copy">
           <div className={`micro-label ${dark ? 'light-label' : ''}`}><span/>{eyebrow}</div>

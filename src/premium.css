@@ -651,3 +651,7 @@ p:lang(bn), blockquote:lang(bn) { letter-spacing: normal; line-height: 1.9; }
 .course-card-grid footer .course-price > strong { font-size: 28px; }
 .course-card-meta > div { min-width: 0; }
 .course-card-meta strong { overflow-wrap: normal; }
+
+/* Professional finish: no looping decorative motion, glow, beams or orbit rings */
+.hero-beam,.hero-grid,.hero-orbit,.hero-asterisk,.story-orbit,.page-orb,.page-hero-symbol,.cta-orbit,.motion-control,.hero-pause { display: none !important; }
+.scene-deck,.floating-note,.floating-result,.registration-ticket,.ticker-group b,.moment-end>span:first-child,.footer-signature>b,.test-number { animation: none !important; }

@@ -8,7 +8,7 @@
   .nav-cta { min-height: 44px; padding: 10px 12px; font-size: 13px; }
   .brand img { width: 38px; height: 38px; }
   .brand-wordmark>strong { font-size: 22px; }
-  .brand-wordmark>small { font-size: 8px; letter-spacing: .8px; }
+  .brand-wordmark>small { font-size: 11px; letter-spacing: .8px; }
   .mobile-menu { max-height: calc(100dvh - 72px); padding-bottom: max(24px, env(safe-area-inset-bottom)); }
   .mobile-menu>details a { font-size: 16px; min-height: 48px; padding: 12px; }
   .site-contact-bar { padding: 8px 0; }
@@ -39,13 +39,13 @@
   .scene-photo { padding: 12px 12px 0; border-radius: 10px; box-shadow: none; }
   .scene-photo.position-0 { position: relative; transform: none; }
   .scene-photo.position-1,.scene-photo.position-2 { display: none; }
-  .scene-photo-top { height: auto; min-height: 32px; flex-wrap: wrap; gap: 6px 12px; font-size: 10px; padding-bottom: 12px; }
-  .scene-photo-top>b { font-size: 10px; letter-spacing: .3px; }
+  .scene-photo-top { height: auto; min-height: 32px; flex-wrap: wrap; gap: 6px 12px; font-size: 11px; padding-bottom: 12px; }
+  .scene-photo-top>b { font-size: 11px; letter-spacing: .3px; }
   .scene-photo-image { height: auto; aspect-ratio: 4 / 3; }
   .scene-photo-bottom { height: auto; min-height: 60px; padding: 14px 0; font-size: 14px; line-height: 1.65; }
   .floating-note,.hero-orbit,.hero-asterisk,.hero-ghost-word { display: none; }
   .floating-result { display: none; position: static; width: 100%; margin-top: 16px; padding: 18px 20px; border-radius: 8px; transform: none; animation: none; box-shadow: none; }
-  .result-label { font-size: 10px; letter-spacing: .7px; }
+  .result-label { font-size: 11px; letter-spacing: .7px; }
   .floating-result>div { margin: 12px 0 8px; gap: 16px; }
   .floating-result strong { font-size: 44px; letter-spacing: -2px; }
   .floating-result>div>span { font-size: 12px; }

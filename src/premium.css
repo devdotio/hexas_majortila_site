@@ -655,3 +655,13 @@ p:lang(bn), blockquote:lang(bn) { letter-spacing: normal; line-height: 1.9; }
 /* Professional finish: no looping decorative motion, glow, beams or orbit rings */
 .hero-beam,.hero-grid,.hero-orbit,.hero-asterisk,.story-orbit,.page-orb,.page-hero-symbol,.cta-orbit,.motion-control,.hero-pause { display: none !important; }
 .scene-deck,.floating-note,.floating-result,.registration-ticket,.ticker-group b,.moment-end>span:first-child,.footer-signature>b,.test-number { animation: none !important; }
+
+/* Clean header logo (no extra text), no label dashes, static ticker */
+.site-shell .brand img { width: 64px; height: 64px; }
+@media (max-width: 700px) { .site-shell .brand img { width: 52px; height: 52px; } }
+.micro-label>span:empty,.section-label>span:empty,.micro-label:before,.section-label:before { display: none !important; }
+.ticker { transform: none; box-shadow: none; }
+.ticker-track { animation: none !important; transform: none !important; width: 100%; justify-content: center; }
+.ticker-group:nth-child(n+2) { display: none; }
+.ticker-group { flex-wrap: wrap; justify-content: center; gap: 12px 44px; }
+.label-line { display: none !important; }

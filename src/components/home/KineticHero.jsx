@@ -60,7 +60,7 @@ export default function KineticHero({ navigate }) {
     <div className="hero-ghost-word" aria-hidden="true">GO FURTHER</div>
     <div className="container kinetic-hero-layout">
       <div className="kinetic-copy">
-        <div className="hero-location"><span className="label-line"/>HEXA’S MAJORTILA <span className="location-separator">/</span> SYLHET</div>
+        <div className="hero-location">HEXA’S MAJORTILA <span className="location-separator">/</span> SYLHET</div>
         <div key={`copy-${active}-${revision}`} className="scene-copy" aria-live="off"><div className="hero-kicker">{scene.kicker}</div><h1 aria-label={`${scene.first} ${scene.last}`}><LetterLine text={scene.first}/><LetterLine text={scene.last} accent/></h1><p lang="bn">{scene.copy}</p></div>
         <div className="kinetic-actions"><button className="button button-primary button-large magnetic-button" onClick={()=>navigate('/courses')}>Explore your possibilities <span><Arrow/></span></button><button className="campus-link" onClick={explore}><span aria-hidden="true">↘</span>Inside HEXA’S</button></div>
         <div className="hero-social-proof"><div className="proof-faces" aria-hidden="true"><img src="/images/student4.webp" alt=""/><img src="/images/student2.webp" alt=""/><img src="/images/student0.webp" alt=""/></div><div><strong>আপনার goal, আমাদের support।</strong><span>একসাথে শেখা, আপনার মতো করে এগোনো।</span></div></div>
@@ -69,7 +69,7 @@ export default function KineticHero({ navigate }) {
                         <div className="hero-art-parallax"><div className="scene-deck">
           {scenes.map((s,i)=>{const position=(i-active+scenes.length)%scenes.length;return <div key={s.name} className={`scene-photo position-${position}`} aria-hidden={position!==0}><div className="scene-photo-top"><span>HEXA’S / MAJORTILA</span><b>{s.tag}</b></div><div className="scene-photo-image"><img src={s.image} alt={position===0?s.alt:''} fetchPriority={i===0?'high':'auto'} width="900" height="650"/></div><div className="scene-photo-bottom"><span>{s.caption}</span><Arrow size={22}/></div></div>})}
         </div></div>
-        <div className="floating-note" key={`note-${active}`}><span className="note-index">0{active+1}</span><div><span>YOUR NEXT CHAPTER</span><strong>{scene.note}</strong></div><span className="note-spark" aria-hidden="true">✦</span></div>
+        <div className="floating-note" key={`note-${active}`}><span className="note-index">0{active+1}</span><div><span>YOUR NEXT CHAPTER</span><strong>{scene.note}</strong></div></div>
         <div className="floating-result"><span className="result-label">A MOMENT WORTH CELEBRATING</span><div><strong>8.0</strong><span>OVERALL<br/>IELTS BAND</span></div><small>Mashuda Siddika Maisha</small></div>
         <span className="orbit-label" aria-hidden="true">LEARN. PRACTISE. BECOME.</span>
       </div>

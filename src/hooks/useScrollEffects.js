@@ -12,7 +12,7 @@ export default function useScrollEffects(route, motion) {
     const desktop = window.matchMedia('(min-width: 981px) and (min-height: 740px)')
     let frame = 0
     function configure() {
-      story?.classList.toggle('is-scroll-scene', motion && desktop.matches)
+      story?.classList.remove('is-scroll-scene')
       queue()
     }
     function render() {
@@ -31,7 +31,7 @@ export default function useScrollEffects(route, motion) {
           el.style.setProperty('--parallax', String(clamp((height - bounds.top) / (height + bounds.height)) - .5))
         }
       }
-      if (story && viewport && desktop.matches && !story.contains(document.activeElement)) {
+      if (story && viewport && story.classList.contains('is-scroll-scene') && !story.contains(document.activeElement)) {
         const stage = story.querySelector('.story-stage')
         const header = document.querySelector('.header')?.offsetHeight || 94
         const bounds = story.getBoundingClientRect()
